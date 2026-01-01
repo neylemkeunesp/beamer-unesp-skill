@@ -1,0 +1,139 @@
+% Apresentação Beamer - Template UNESP Dark Mode
+% Autor: Ney Lemke
+% Instituição: UNESP
+
+\documentclass[aspectratio=169,12pt]{beamer}
+
+% Pacotes necessários
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{amsmath,amsfonts,amssymb}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+\usepackage{listings}
+
+% Configuração do tema dark
+\usetheme{Madrid}
+\usecolortheme{beaver}
+
+% Cores personalizadas para dark mode
+\definecolor{darkbg}{RGB}{26,26,26}
+\definecolor{darkfg}{RGB}{229,229,229}
+\definecolor{accent}{RGB}{102,126,234}
+\definecolor{secondary}{RGB}{118,75,162}
+\definecolor{success}{RGB}{34,197,94}
+\definecolor{warning}{RGB}{251,191,36}
+\definecolor{danger}{RGB}{239,68,68}
+\definecolor{codebg}{RGB}{40,40,40}
+
+% Configuração das cores do tema
+\setbeamercolor{background canvas}{bg=darkbg}
+\setbeamercolor{normal text}{fg=darkfg}
+\setbeamercolor{structure}{fg=accent}
+\setbeamercolor{title page}{fg=darkfg}
+\setbeamercolor{frametitle}{fg=darkfg,bg=accent}
+\setbeamercolor{block title}{fg=white,bg=accent}
+\setbeamercolor{block body}{fg=darkfg,bg=darkbg!80}
+\setbeamercolor{block title alerted}{fg=black,bg=danger}
+\setbeamercolor{block title example}{fg=black,bg=success}
+\setbeamercolor{block body alerted}{fg=black,bg=danger!20}
+\setbeamercolor{block body example}{fg=black,bg=success!20}
+\setbeamercolor{item}{fg=accent}
+\setbeamercolor{navigation symbols}{bg=darkbg,fg=darkfg}
+
+% Configuração de código
+\lstset{
+    backgroundcolor=\color{codebg},
+    basicstyle=\ttfamily\footnotesize\color{darkfg},
+    keywordstyle=\color{accent},
+    commentstyle=\color{success},
+    stringstyle=\color{warning},
+    breaklines=true,
+    showstringspaces=false
+}
+
+% Remover símbolos de navegação
+\setbeamertemplate{navigation symbols}{}
+
+% Customizar footline
+\setbeamertemplate{footline}[frame number]
+
+% Configurações de hyperlink
+\hypersetup{
+    colorlinks=true,
+    linkcolor=accent,
+    urlcolor=accent,
+    citecolor=accent
+}
+
+% ============================================================================
+% INFORMAÇÕES DA APRESENTAÇÃO (EDITAR AQUI)
+% ============================================================================
+\title[{{SHORT_TITLE}}]{{{TITLE}}}
+\subtitle{{{SUBTITLE}}}
+\author{{{AUTHOR}}}
+\institute{Unesp}
+\date{\today}
+
+% Logo da UNESP (copiar logo_unesp.png para o diretório do projeto)
+\titlegraphic{\includegraphics[height=1.2cm]{logo_unesp.png}}
+
+\begin{document}
+
+% ============================================================================
+% SLIDE DE ABERTURA
+% ============================================================================
+
+\begin{frame}
+    \titlepage
+    \begin{center}
+        \textcolor{accent}{{{TITLE_ICONS}}}
+    \end{center}
+\end{frame}
+
+% ============================================================================
+% CONTEÚDO (INSERIR SEÇÕES E SLIDES AQUI)
+% ============================================================================
+
+{{CONTENT}}
+
+% ============================================================================
+% SLIDES FINAIS
+% ============================================================================
+
+\section{Conclusão}
+
+\begin{frame}{Contato}
+    \begin{center}
+        \vspace{0.5cm}
+        
+        \textcolor{accent}{\faEnvelope}\, \textbf{ney.lemke@unesp.br} \\
+        
+        \vspace{1cm}
+        
+        {{CONTACT_INFO}}
+    \end{center}
+\end{frame}
+
+\begin{frame}{}
+    \begin{center}
+        \textcolor{accent}{\Huge {{CLOSING_ICON}}}
+        
+        \vspace{1cm}
+        
+        {\Large \textbf{Obrigado pela atenção!}}
+        
+        \vspace{0.5cm}
+        
+        \textcolor{secondary}{\textit{{{CLOSING_MESSAGE}}}}
+        
+        \vspace{1cm}
+        
+        \textcolor{accent}{{{FOOTER_ICONS}}}
+    \end{center}
+\end{frame}
+
+\end{document}
